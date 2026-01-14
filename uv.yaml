@@ -1,6 +1,6 @@
 package:
   name: uv
-  version: "0.9.24"
+  version: "0.9.25"
   epoch: 0 # GHSA-xwfj-jgwm-7wp5
   description: An extremely fast Python package installer and resolver, written in Rust.
   copyright:
@@ -39,7 +39,7 @@ pipeline:
     with:
       repository: https://github.com/astral-sh/uv
       tag: ${{package.version}}
-      expected-commit: 0fda1525ebe299786a732b8f9560b10f28f6ad2d
+      expected-commit: 38fcac0f3668986727aa7ba6290e8cb94c1dbe5f
 
   - runs: |
       cargo auditable build --locked --release
